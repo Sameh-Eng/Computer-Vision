@@ -1,0 +1,9 @@
+numpy==2.5.0
+opencv-contrib-python==5.1.0.95
+Pillow==12.2.0
+matplotlib==3.11.1
+scikit-learn==1.9.0
+scipy==1.18.0
+torch==2.14.0
+# Optional for Hugging Face Spaces web UI deployment (app.py):
+# gradio>=5.0.0

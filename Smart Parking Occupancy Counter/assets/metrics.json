@@ -1,0 +1,12 @@
+{
+  "mog2_only_accuracy_pct": 36.388888888888886,
+  "raw_hybrid_accuracy_pct": 95.0,
+  "smoothed_accuracy_pct": 91.94444444444444,
+  "raw_false_flickers": 12,
+  "smoothed_false_flickers": 2,
+  "flicker_reduction_pct": 83.33333333333334,
+  "clip_peak_occupancy_pct": 83.33333333333334,
+  "daily_peak_occupancy_pct": 100.0,
+  "daily_peak_time": "14:15",
+  "daily_mean_occupancy_pct": 44.1025641025641
+}

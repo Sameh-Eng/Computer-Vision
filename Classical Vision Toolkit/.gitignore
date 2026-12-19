@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Datasets & large raw media
+datasets/
+data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.raw
+*.dng
+
+# Secrets & environment
+.env
+.venv/
+venv/
+*.key
+*.pem
+secrets.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db

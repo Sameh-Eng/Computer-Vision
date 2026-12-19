@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets and large raw captures
+data/
+datasets/
+*.mp4
+*.avi
+*.mov
+*.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+numpy==2.5.0
+opencv-contrib-python==5.1.0.95
+torch==2.14.0
+Pillow==12.2.0
+matplotlib==3.11.1

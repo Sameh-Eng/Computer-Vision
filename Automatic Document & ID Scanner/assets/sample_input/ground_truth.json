@@ -1,0 +1,106 @@
+[
+  {
+    "filename": "doc_01_invoice.png",
+    "title": "Lab Equipment Invoice",
+    "path": "C:\\Users\\Sameh Reda\\Downloads\\CV\\Automatic Document & ID Scanner\\assets\\sample_input\\doc_01_invoice.png",
+    "gt_corners": [
+      [
+        306.3292541503906,
+        164.7040252685547
+      ],
+      [
+        658.7548217773438,
+        106.13526916503906
+      ],
+      [
+        708.904541015625,
+        661.4645385742188
+      ],
+      [
+        249.2231903076172,
+        671.3968505859375
+      ]
+    ],
+    "true_width": 620,
+    "true_height": 860,
+    "true_aspect_ratio": 0.7209
+  },
+  {
+    "filename": "doc_02_student_id.png",
+    "title": "University Student ID Card",
+    "path": "C:\\Users\\Sameh Reda\\Downloads\\CV\\Automatic Document & ID Scanner\\assets\\sample_input\\doc_02_student_id.png",
+    "gt_corners": [
+      [
+        207.1273956298828,
+        157.71604919433594
+      ],
+      [
+        717.9835205078125,
+        248.40606689453125
+      ],
+      [
+        758.7257690429688,
+        562.5934448242188
+      ],
+      [
+        162.18243408203125,
+        529.0210571289062
+      ]
+    ],
+    "true_width": 680,
+    "true_height": 430,
+    "true_aspect_ratio": 1.5814
+  },
+  {
+    "filename": "doc_03_transcript_table.png",
+    "title": "Academic Grade Transcript",
+    "path": "C:\\Users\\Sameh Reda\\Downloads\\CV\\Automatic Document & ID Scanner\\assets\\sample_input\\doc_03_transcript_table.png",
+    "gt_corners": [
+      [
+        312.8345947265625,
+        108.39519500732422
+      ],
+      [
+        650.3883666992188,
+        183.21450805664062
+      ],
+      [
+        695.7178344726562,
+        670.3184814453125
+      ],
+      [
+        244.136474609375,
+        638.0660400390625
+      ]
+    ],
+    "true_width": 620,
+    "true_height": 860,
+    "true_aspect_ratio": 0.7209
+  },
+  {
+    "filename": "doc_04_hard_tilt_notes.png",
+    "title": "Clipped-Corner Field Notes (Hough Fallback)",
+    "path": "C:\\Users\\Sameh Reda\\Downloads\\CV\\Automatic Document & ID Scanner\\assets\\sample_input\\doc_04_hard_tilt_notes.png",
+    "gt_corners": [
+      [
+        310.6318054199219,
+        178.256591796875
+      ],
+      [
+        661.3070678710938,
+        103.32595825195312
+      ],
+      [
+        715.6204833984375,
+        645.392333984375
+      ],
+      [
+        258.527099609375,
+        664.356201171875
+      ]
+    ],
+    "true_width": 600,
+    "true_height": 800,
+    "true_aspect_ratio": 0.75
+  }
+]
